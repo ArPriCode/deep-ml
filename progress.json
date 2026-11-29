@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:29:20.863Z",
+  "generated_at": "2026-11-29T13:38:02.890Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1066,6 +1066,19 @@
       "last_pushed_at": "2026-11-28T09:29:20.293Z",
       "language": "python",
       "lines": 63
+    },
+    "problem:226": {
+      "kind": "problem",
+      "id": "226",
+      "title": "Pass@k and Majority Voting Evaluation Metrics",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/226",
+      "path": "problems/0226-pass-k-and-majority-voting-evaluation-metrics",
+      "first_solved_at": "2026-11-29T13:38:02.204Z",
+      "last_pushed_at": "2026-11-29T13:38:02.204Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
