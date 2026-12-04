@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:51:00.635Z",
+  "generated_at": "2026-12-04T13:51:14.174Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1142,6 +1142,19 @@
       "last_pushed_at": "2026-12-04T13:50:50.409Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:score-a-forecaster": {
+      "kind": "intuition",
+      "id": "score-a-forecaster",
+      "title": "Score a forecaster",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/score-a-forecaster",
+      "path": "intuition/score-a-forecaster-score-a-forecaster",
+      "first_solved_at": "2026-12-04T13:51:13.531Z",
+      "last_pushed_at": "2026-12-04T13:51:13.531Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }

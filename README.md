@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**88** solved · 83 problems · 3 labs · 1 math · 1 intuition
+**89** solved · 83 problems · 3 labs · 1 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -115,6 +115,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
+| [Score a forecaster](https://www.deep-ml.com/intuition/score-a-forecaster) | easy | 2026-12-04 | [solution](intuition/score-a-forecaster-score-a-forecaster) |
 
 ---
 
