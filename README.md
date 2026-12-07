@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**96** solved · 84 problems · 4 labs · 1 math · 7 intuition
+**97** solved · 84 problems · 4 labs · 2 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -111,6 +111,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Communication Cost of Sharding Along an Axis](https://www.deep-ml.com/math-problems/681) | medium | 2026-12-03 | [solution](math/0681-communication-cost-of-sharding-along-an-axis) |
+| [Scaling Efficiency Across N GPUs](https://www.deep-ml.com/math-problems/682) | medium | 2026-12-07 | [solution](math/0682-scaling-efficiency-across-n-gpus) |
 
 ## Intuition
 
