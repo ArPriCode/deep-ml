@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:01:05.954Z",
+  "generated_at": "2026-12-07T11:03:22.668Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1257,6 +1257,19 @@
       "path": "math/0682-scaling-efficiency-across-n-gpus",
       "first_solved_at": "2026-12-07T11:01:04.848Z",
       "last_pushed_at": "2026-12-07T11:01:04.848Z"
+    },
+    "problem:948": {
+      "kind": "problem",
+      "id": "948",
+      "title": "Find Most Frequent Token Pair for BPE",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/948",
+      "path": "problems/0948-find-most-frequent-token-pair-for-bpe",
+      "first_solved_at": "2026-12-07T11:03:11.665Z",
+      "last_pushed_at": "2026-12-07T11:03:11.665Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
