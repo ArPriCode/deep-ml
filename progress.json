@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:45:10.345Z",
+  "generated_at": "2026-12-10T07:49:32.575Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1348,6 +1348,19 @@
       "last_pushed_at": "2026-12-09T12:45:09.421Z",
       "language": "python",
       "lines": 4
+    },
+    "lab:7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c": {
+      "kind": "lab",
+      "id": "7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c",
+      "title": "Lowest Bits per Character",
+      "difficulty": "medium",
+      "category": "Language Modeling",
+      "url": "https://www.deep-ml.com/labs/7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c",
+      "path": "labs/7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c-lowest-bits-per-character",
+      "first_solved_at": "2026-12-10T07:49:31.834Z",
+      "last_pushed_at": "2026-12-10T07:49:31.834Z",
+      "language": "python",
+      "lines": 62
     }
   }
 }
