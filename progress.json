@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:35:17.895Z",
+  "generated_at": "2026-12-11T12:36:23.419Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1372,6 +1372,19 @@
       "path": "math/0575-optical-flow-brightness-constancy-the-aperture-problem-and-the-lucas-kanade-equations",
       "first_solved_at": "2026-12-11T12:35:16.911Z",
       "last_pushed_at": "2026-12-11T12:35:16.911Z"
+    },
+    "problem:11": {
+      "kind": "problem",
+      "id": "11",
+      "title": "Solve Linear Equations using Jacobi Method",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/11",
+      "path": "problems/0011-solve-linear-equations-using-jacobi-method",
+      "first_solved_at": "2026-12-11T12:36:22.454Z",
+      "last_pushed_at": "2026-12-11T12:36:22.454Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
