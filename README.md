@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**108** solved · 89 problems · 5 labs · 3 math · 11 intuition
+**109** solved · 89 problems · 5 labs · 3 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -126,6 +126,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-08 | [solution](intuition/temperature-confident-or-cautious) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-09 | [solution](intuition/fair-share-fair-share) |
+| [Fix the colors](https://www.deep-ml.com/intuition/fix-the-colors) | easy | 2026-12-12 | [solution](intuition/fix-the-colors-fix-the-colors) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-04 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-04 | [solution](intuition/is-it-luck-is-it-luck) |
 | [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-04 | [solution](intuition/never-say-never-never-say-never) |
