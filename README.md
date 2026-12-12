@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**107** solved · 89 problems · 5 labs · 3 math · 10 intuition
+**108** solved · 89 problems · 5 labs · 3 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -134,6 +134,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-04 | [solution](intuition/too-small-to-store-too-small-to-store) |
 | [Twenty jelly beans](https://www.deep-ml.com/intuition/twenty-jelly-beans) | easy | 2026-12-04 | [solution](intuition/twenty-jelly-beans-twenty-jelly-beans) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-08 | [solution](intuition/yes-or-no-yes-or-no-chances) |
+| [Zoom in](https://www.deep-ml.com/intuition/zoom-in) | easy | 2026-12-12 | [solution](intuition/zoom-in-zoom-in) |
 
 ---
 
