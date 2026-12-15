@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:40:20.891Z",
+  "generated_at": "2026-12-15T07:41:07.266Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1487,6 +1487,19 @@
       "path": "math/0516-maml-as-empirical-bayes-with-an-implicit-gaussian-prior",
       "first_solved_at": "2026-12-15T07:40:20.146Z",
       "last_pushed_at": "2026-12-15T07:40:20.146Z"
+    },
+    "problem:17": {
+      "kind": "problem",
+      "id": "17",
+      "title": "K-Means Clustering",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/17",
+      "path": "problems/0017-k-means-clustering",
+      "first_solved_at": "2026-12-15T07:41:06.273Z",
+      "last_pushed_at": "2026-12-15T07:41:06.273Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
