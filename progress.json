@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:42:17.737Z",
+  "generated_at": "2026-12-16T14:26:24.139Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1513,6 +1513,19 @@
       "last_pushed_at": "2026-12-15T07:42:17.094Z",
       "language": "python",
       "lines": 20
+    },
+    "lab:15": {
+      "kind": "lab",
+      "id": "15",
+      "title": "Dimensionality Reduction with Sklearn",
+      "difficulty": "easy",
+      "category": "Dimensionality Reduction",
+      "url": "https://www.deep-ml.com/labs/15",
+      "path": "labs/0015-dimensionality-reduction-with-sklearn",
+      "first_solved_at": "2026-12-16T14:26:23.360Z",
+      "last_pushed_at": "2026-12-16T14:26:23.360Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
