@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**119** solved · 95 problems · 8 labs · 4 math · 12 intuition
+**120** solved · 95 problems · 8 labs · 4 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -135,6 +135,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-08 | [solution](intuition/temperature-confident-or-cautious) |
+| [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-17 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-09 | [solution](intuition/fair-share-fair-share) |
 | [Fix the colors](https://www.deep-ml.com/intuition/fix-the-colors) | easy | 2026-12-12 | [solution](intuition/fix-the-colors-fix-the-colors) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-04 | [solution](intuition/how-confused-how-confused-is-the-model) |
