@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:50:16.772Z",
+  "generated_at": "2026-12-18T02:36:34.582Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1552,6 +1552,19 @@
       "last_pushed_at": "2026-12-17T07:50:16.095Z",
       "language": "python",
       "lines": 2
+    },
+    "lab:80ecfc34-f1fb-4216-8dd0-a9c24d764e02": {
+      "kind": "lab",
+      "id": "80ecfc34-f1fb-4216-8dd0-a9c24d764e02",
+      "title": "Best Node Classifier with 20 Labels per Class",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02",
+      "path": "labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02-best-node-classifier-with-20-labels-per-class",
+      "first_solved_at": "2026-12-18T02:36:33.852Z",
+      "last_pushed_at": "2026-12-18T02:36:33.852Z",
+      "language": "python",
+      "lines": 139
     }
   }
 }
