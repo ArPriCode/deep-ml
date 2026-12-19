@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:06:44.455Z",
+  "generated_at": "2026-12-19T10:07:47.148Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1576,6 +1576,19 @@
       "path": "math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior",
       "first_solved_at": "2026-12-19T10:06:43.631Z",
       "last_pushed_at": "2026-12-19T10:06:43.631Z"
+    },
+    "problem:2691": {
+      "kind": "problem",
+      "id": "2691",
+      "title": "CoT-SC Majority Vote and the Two Back-Off Rules Between ReAct and CoT-SC",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2691",
+      "path": "problems/2691-cot-sc-majority-vote-and-the-two-back-off-rules-between-react-and-cot-sc",
+      "first_solved_at": "2026-12-19T10:07:46.413Z",
+      "last_pushed_at": "2026-12-19T10:07:46.413Z",
+      "language": "python",
+      "lines": 85
     }
   }
 }
