@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:07:47.148Z",
+  "generated_at": "2026-12-20T04:13:10.412Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1589,6 +1589,19 @@
       "last_pushed_at": "2026-12-19T10:07:46.413Z",
       "language": "python",
       "lines": 85
+    },
+    "intuition:ask-a-hundred-judges": {
+      "kind": "intuition",
+      "id": "ask-a-hundred-judges",
+      "title": "Ask 25 bad judges",
+      "difficulty": "easy",
+      "category": "Classic machine learning",
+      "url": "https://www.deep-ml.com/intuition/ask-a-hundred-judges",
+      "path": "intuition/ask-a-hundred-judges-ask-25-bad-judges",
+      "first_solved_at": "2026-12-20T04:13:09.752Z",
+      "last_pushed_at": "2026-12-20T04:13:09.752Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
