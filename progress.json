@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:15:44.791Z",
+  "generated_at": "2026-12-21T07:08:01.666Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1615,6 +1615,19 @@
       "last_pushed_at": "2026-12-20T04:15:43.962Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:793": {
+      "kind": "problem",
+      "id": "793",
+      "title": "Aspect-Ratio Preserving Image Tiling for Vision Transformers",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/793",
+      "path": "problems/0793-aspect-ratio-preserving-image-tiling-for-vision-transformers",
+      "first_solved_at": "2026-12-21T07:08:00.823Z",
+      "last_pushed_at": "2026-12-21T07:08:00.823Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
