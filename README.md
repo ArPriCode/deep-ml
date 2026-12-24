@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**133** solved · 101 problems · 10 labs · 6 math · 16 intuition
+**134** solved · 101 problems · 10 labs · 6 math · 17 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -150,6 +150,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-17 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-09 | [solution](intuition/fair-share-fair-share) |
 | [Fix the colors](https://www.deep-ml.com/intuition/fix-the-colors) | easy | 2026-12-12 | [solution](intuition/fix-the-colors-fix-the-colors) |
+| [Grade on a curve](https://www.deep-ml.com/intuition/grade-on-a-curve) | easy | 2026-12-24 | [solution](intuition/grade-on-a-curve-grade-on-a-curve) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-04 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-04 | [solution](intuition/is-it-luck-is-it-luck) |
 | [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-04 | [solution](intuition/never-say-never-never-say-never) |
