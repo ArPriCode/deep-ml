@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:37:26.501Z",
+  "generated_at": "2026-12-25T02:59:22.122Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1743,6 +1743,19 @@
       "last_pushed_at": "2026-12-24T09:37:25.623Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:1212": {
+      "kind": "problem",
+      "id": "1212",
+      "title": "Quaternion SLERP Interpolation",
+      "difficulty": "medium",
+      "category": "Robotics",
+      "url": "https://www.deep-ml.com/problems/1212",
+      "path": "problems/1212-quaternion-slerp-interpolation",
+      "first_solved_at": "2026-12-25T02:59:21.398Z",
+      "last_pushed_at": "2026-12-25T02:59:21.398Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
