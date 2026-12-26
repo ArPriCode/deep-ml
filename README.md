@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**137** solved · 104 problems · 10 labs · 6 math · 17 intuition
+**138** solved · 104 problems · 11 labs · 6 math · 17 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -129,6 +129,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Design Your Own Optimizer (NumPy)](https://www.deep-ml.com/labs/8) | medium | 2026-12-14 | [solution](labs/0008-design-your-own-optimizer-numpy) |
 | [Lowest Bits per Character](https://www.deep-ml.com/labs/7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c) | medium | 2026-12-10 | [solution](labs/7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c-lowest-bits-per-character) |
 | [MLP with Dropout and BatchNorm](https://www.deep-ml.com/labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b) | medium | 2026-12-06 | [solution](labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b-mlp-with-dropout-and-batchnorm) |
+| [MNIST: Design Your Own Tinygrad Optimizer](https://www.deep-ml.com/labs/32) | medium | 2026-12-26 | [solution](labs/0032-mnist-design-your-own-tinygrad-optimizer) |
 | [Best Node Classifier with 20 Labels per Class](https://www.deep-ml.com/labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02) | hard | 2026-12-18 | [solution](labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02-best-node-classifier-with-20-labels-per-class) |
 | [Fastest CPU GEMM](https://www.deep-ml.com/labs/83139444-71ac-4336-b380-eb36f8427753) | hard | 2026-12-22 | [solution](labs/83139444-71ac-4336-b380-eb36f8427753-fastest-cpu-gemm) |
 
