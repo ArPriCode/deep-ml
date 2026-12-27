@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:23:56.932Z",
+  "generated_at": "2026-12-27T02:24:54.230Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1806,6 +1806,19 @@
       "path": "math/0339-yarn-which-rope-frequencies-to-stretch-and-by-how-much",
       "first_solved_at": "2026-12-27T02:23:56.141Z",
       "last_pushed_at": "2026-12-27T02:23:56.141Z"
+    },
+    "problem:49": {
+      "kind": "problem",
+      "id": "49",
+      "title": "Implement Adam Optimization Algorithm",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/49",
+      "path": "problems/0049-implement-adam-optimization-algorithm",
+      "first_solved_at": "2026-12-27T02:24:53.367Z",
+      "last_pushed_at": "2026-12-27T02:24:53.367Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
