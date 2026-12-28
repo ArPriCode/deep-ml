@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**141** solved · 106 problems · 11 labs · 7 math · 17 intuition
+**142** solved · 106 problems · 11 labs · 7 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -153,6 +153,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Ask 25 bad judges](https://www.deep-ml.com/intuition/ask-a-hundred-judges) | easy | 2026-12-20 | [solution](intuition/ask-a-hundred-judges-ask-25-bad-judges) |
 | [Ask the wrong crowd](https://www.deep-ml.com/intuition/ask-the-wrong-crowd) | easy | 2026-12-24 | [solution](intuition/ask-the-wrong-crowd-ask-the-wrong-crowd) |
+| [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-28 | [solution](intuition/at-least-one-right-at-least-one-right) |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-08 | [solution](intuition/temperature-confident-or-cautious) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-17 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-09 | [solution](intuition/fair-share-fair-share) |
