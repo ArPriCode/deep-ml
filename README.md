@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**142** solved · 106 problems · 11 labs · 7 math · 18 intuition
+**143** solved · 107 problems · 11 labs · 7 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -99,6 +99,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Resource Dilation Factor for Scheduling](https://www.deep-ml.com/problems/623) | medium | 2026-10-04 | [solution](problems/0623-resource-dilation-factor-for-scheduling) |
 | [Robust Line Fitting: Least Absolute Deviations by LP and Huber by IRLS](https://www.deep-ml.com/problems/1818) | medium | 2026-11-08 | [solution](problems/1818-robust-line-fitting-least-absolute-deviations-by-lp-and-huber-by-irls) |
 | [SGD with Momentum Step](https://www.deep-ml.com/problems/1235) | medium | 2026-10-01 | [solution](problems/1235-sgd-with-momentum-step) |
+| [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-12-28 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2026-12-11 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Spreadsheet Formula Engine with Cycle Detection](https://www.deep-ml.com/problems/1155) | medium | 2026-12-09 | [solution](problems/1155-spreadsheet-formula-engine-with-cycle-detection) |
 | [The InfoNCE Critic Loss of Contrastive RL](https://www.deep-ml.com/problems/2776) | medium | 2026-12-05 | [solution](problems/2776-the-infonce-critic-loss-of-contrastive-rl) |
