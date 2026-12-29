@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**143** solved · 107 problems · 11 labs · 7 math · 18 intuition
+**144** solved · 108 problems · 11 labs · 7 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -101,6 +101,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [SGD with Momentum Step](https://www.deep-ml.com/problems/1235) | medium | 2026-10-01 | [solution](problems/1235-sgd-with-momentum-step) |
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-12-28 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2026-12-11 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
+| [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2026-12-29 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
 | [Spreadsheet Formula Engine with Cycle Detection](https://www.deep-ml.com/problems/1155) | medium | 2026-12-09 | [solution](problems/1155-spreadsheet-formula-engine-with-cycle-detection) |
 | [The InfoNCE Critic Loss of Contrastive RL](https://www.deep-ml.com/problems/2776) | medium | 2026-12-05 | [solution](problems/2776-the-infonce-critic-loss-of-contrastive-rl) |
 | [The PPO-ptx Objective: Per-Token KL Penalty, Reward on the Last Token, and the Pretraining Term](https://www.deep-ml.com/problems/2655) | medium | 2026-11-30 | [solution](problems/2655-the-ppo-ptx-objective-per-token-kl-penalty-reward-on-the-last-token-and-the-pretraining-term) |
