@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**145** solved · 108 problems · 12 labs · 7 math · 18 intuition
+**146** solved · 108 problems · 12 labs · 8 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -143,6 +143,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Communication Cost of Sharding Along an Axis](https://www.deep-ml.com/math-problems/681) | medium | 2026-12-03 | [solution](math/0681-communication-cost-of-sharding-along-an-axis) |
+| [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-31 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-23 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
 | [Optical Flow: Brightness Constancy, the Aperture Problem and the Lucas-Kanade Equations](https://www.deep-ml.com/math-problems/575) | medium | 2026-12-11 | [solution](math/0575-optical-flow-brightness-constancy-the-aperture-problem-and-the-lucas-kanade-equations) |
 | [Scaling Efficiency Across N GPUs](https://www.deep-ml.com/math-problems/682) | medium | 2026-12-07 | [solution](math/0682-scaling-efficiency-across-n-gpus) |
