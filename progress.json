@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:44:51.372Z",
+  "generated_at": "2027-01-02T13:49:00.098Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1895,6 +1895,19 @@
       "last_pushed_at": "2027-01-01T05:44:50.691Z",
       "language": "python",
       "lines": 5
+    },
+    "problem:510": {
+      "kind": "problem",
+      "id": "510",
+      "title": "Markov Decision Process Simulator",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/510",
+      "path": "problems/0510-markov-decision-process-simulator",
+      "first_solved_at": "2027-01-02T13:48:58.850Z",
+      "last_pushed_at": "2027-01-02T13:48:58.850Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
